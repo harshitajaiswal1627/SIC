@@ -1,0 +1,1 @@
+print("1"+str(0)+str(0)+str(0))
